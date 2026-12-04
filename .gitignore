@@ -1,0 +1,6 @@
+.env
+*.local.php
+yeschool-config.php
+vendor/
+rate.json
+__pycache__/
